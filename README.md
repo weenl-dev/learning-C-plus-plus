@@ -1,14 +1,20 @@
-# Welcome to my repositories #
-**This is the place where I'm going to add new repositories for what I've learned.**
+# Welcome to my repository
 
-# Repositories #
+**This is where I'm going to add new projects and share what I've learned.**
 
-### calculator [📎](./calculator.cpp) ###
-**This is the first project I've ever created, which is a simple calculator.**
+# Projects
 
-### ATM [🏧](./ATM.cpp) ###
-**This is the second project I've created, which is an ATM system.**
+### Calculator [📎](./calculator.cpp)
+**This is the first project I've ever created. It's a simple calculator.**
 
-### Number Guessing Game ##
+### ATM [🏧](./ATM.cpp)
+**This is the second project I've created. It's an ATM system.**
+
+### Number Guessing Game
 **This is one of the projects I've created.**
-[Here](./Number_Guessing_Game.cpp)
+[Here](./number-guessing-game.cpp)
+
+# Exercises
+
+**This is where I add exercises to practice what I've learned in C++.**
+[Here](./exercises/)
