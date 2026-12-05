@@ -124,12 +124,12 @@ void gg(float* Secret) {
 void showlevel(std::string* level)
 {
     if(*level == "HARD" || *level == "Hard" || *level == "hard"){
-    std::cout<<"\nGreat! You selected Hard mode.\nI have picked a number between 1 and 1000. You have 10 attempts!\n\n";
+    std::cout<<"\nGreat! You selected Hard mode.\nI have picked a number between 1 and 1000. You have 15 attempts!\n\n";
     }
     if (*level == "MEDIUM" || *level == "Medium" || *level == "medium"){
-        std::cout<<"\nGreat! You selected Medium mode.\nI have picked a number between 1 and 500. You have 9 attempts!\n\n";
+        std::cout<<"\nGreat! You selected Medium mode.\nI have picked a number between 1 and 500. You have 12 attempts!\n\n";
     }
     if (*level == "EASY" || *level == "Easy" || *level == "easy"){
-        std::cout<<"\nGreat! You selected Easy mode.\nI have picked a number between 1 and 100. You have 7 attempts!\n\n";
+        std::cout<<"\nGreat! You selected Easy mode.\nI have picked a number between 1 and 100. You have 8 attempts!\n\n";
     }
 }
