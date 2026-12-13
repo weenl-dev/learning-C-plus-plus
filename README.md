@@ -14,6 +14,10 @@
 **This is one of the projects I've created.**
 [Here](./number-guessing-game.cpp)
 
+### Car Store
+**This is a simple console-based car store project where you can browse cars, view their details, add cars to your shopping cart, and manage your orders.**
+[Here](./Car-Store.cpp)
+
 # Exercises
 
 **This is where I add exercises to practice what I've learned in C++.**
