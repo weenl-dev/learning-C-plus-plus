@@ -4,19 +4,19 @@
 
 # Projects
 
-### Calculator [📎](./calculator.cpp)
+### Calculator [📎](./calculator/calculator.cpp)
 **This is the first project I've ever created. It's a simple calculator.**
 
-### ATM [🏧](./ATM.cpp)
+### ATM [🏧](./atm/ATM.cpp)
 **This is the second project I've created. It's an ATM system.**
 
 ### Number Guessing Game
 **This is one of the projects I've created.**
-[Here](./number-guessing-game.cpp)
+[Here](./number-guessing-game/number-guessing-game.cpp)
 
 ### Car Store
 **This is a simple console-based car store project where you can browse cars, view their details, add cars to your shopping cart, and manage your orders.**
-[Here](./Car-Store.cpp)
+[Here](./car-store/Car-Store.cpp)
 
 # Exercises
 
